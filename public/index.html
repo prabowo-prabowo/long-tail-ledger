@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long Tail Ledger — survivorship-bias backtester for Solana pools</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Long Tail <span>Ledger</span></h1>
+    <p class="tag">Backtest Solana long-tail strategies <b>with the dead pools left in</b> — then see, in dollars, how much survivorship bias was flattering you.</p>
+  </div>
+  <div class="wallet">
+    <div id="sourceBadge" class="badge seed">loading…</div>
+    <button id="connectBtn">Connect Solana wallet</button>
+    <div id="walletAddr" class="muted small"></div>
+  </div>
+</header>
+
+<section class="assumptions card">
+  <h2>Assumptions — visible, editable, applied everywhere</h2>
+  <div class="grid">
+    <label>Position size (USD)<input id="positionUsd" type="number" value="500" min="10"></label>
+    <label>DEX fee per side (bps)<input id="feeBps" type="number" value="25" min="0"></label>
+    <label>Dead-pool exit haircut (%)<input id="deadHaircutPct" type="number" value="90" min="0" max="100"></label>
+    <label>Momentum lookback (h)<input id="lookbackH" type="number" value="24" min="1"></label>
+    <label>Entry if return ≥ (%)<input id="entryRetPct" type="number" value="15"></label>
+    <label>Max risk score<input id="maxRisk" type="number" value="70" min="0" max="100"></label>
+    <label>Hold (h)<input id="holdH" type="number" value="72" min="1"></label>
+    <label>Stop-loss (%)<input id="stopLossPct" type="number" value="30" min="1"></label>
+    <label>Take-profit (%)<input id="takeProfitPct" type="number" value="80" min="1"></label>
+  </div>
+  <p class="muted small">Slippage model: constant-product price impact, size ÷ (reserve/2 + size), charged on entry <i>and</i> exit.
+  Entry fills at the next candle close — no lookahead. A pool that dies while you hold exits at last price × (1 − haircut).</p>
+  <button id="runBtn" class="primary">Run backtest (honest vs survivors-only)</button>
+</section>
+
+<section class="card" id="backtestCard" hidden>
+  <h2>Backtest — the bias, priced</h2>
+  <div id="biasBox"></div>
+  <canvas id="equity" width="1120" height="260"></canvas>
+  <div id="btSummary" class="grid stats"></div>
+  <details><summary>Every trade (with costs)</summary><div id="trades"></div></details>
+</section>
+
+<section class="card">
+  <h2>Risk screener — Solana pools <span class="muted small" id="poolCount"></span></h2>
+  <div class="row">
+    <label class="check"><input type="checkbox" id="hideDead"> hide dead pools <span class="muted">(that's the bias — try the backtest both ways)</span></label>
+    <input id="filter" type="search" placeholder="filter symbol / DEX…">
+  </div>
+  <div class="tablewrap"><table id="pools">
+    <thead><tr><th>Pool</th><th>DEX</th><th>Reserve</th><th>Vol 24h</th><th>Age</th><th>Top-10</th><th>Risk</th><th>Verdict</th><th></th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="muted small">Click a row for the full risk breakdown. “Paper-trade” writes the decision — with the assumptions above — into your decision log below. Paper only; nothing is signed or sent.</p>
+</section>
+
+<section class="card">
+  <h2>Decision log</h2>
+  <div id="log" class="muted">No decisions logged yet. Paper-trade a pool from the screener.</div>
+  <div class="row">
+    <button id="exportBtn">Export log (JSON)</button>
+    <button id="clearBtn">Clear</button>
+  </div>
+</section>
+
+<footer class="muted small">
+  Data: <a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">CoinGecko API</a> ·
+  Solana network (<code>solana</code>) · Paper trading only — not financial advice.
+  <span id="seedNote"></span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

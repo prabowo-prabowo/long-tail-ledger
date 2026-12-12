@@ -1,0 +1,2441 @@
+{
+ "pools": [
+  {
+   "symbol": "ORBIT",
+   "dex": "Raydium",
+   "reserveUsd": 9085,
+   "volume24hUsd": 1744,
+   "ageDays": 383,
+   "top10Pct": 87,
+   "dead": false,
+   "risk": {
+    "total": 56,
+    "verdict": "WATCH",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 9.91571641051066,
+      "detail": "$500 moves price ~9.9% (reserve $9,085)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 19.25,
+      "detail": "top-10 wallets hold 87% · 1171 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 15,
+      "detail": "mint LIVE · freeze LIVE"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "383 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 6.3731631279749665,
+      "detail": "hourly σ 8.8% · max drawdown 62%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 5.80438735882549,
+      "detail": "last trade 4h ago · 24h vol/reserve 0.19×"
+     }
+    ],
+    "impact": 0.0991571641051066,
+    "stats": {
+     "ret": 12.523918424243616,
+     "vol": 0.08816972915380926,
+     "maxDrawdown": 0.6225507190043935,
+     "last": 19.603755560228834
+    }
+   }
+  },
+  {
+   "symbol": "KELP",
+   "dex": "Orca",
+   "reserveUsd": 421574,
+   "volume24hUsd": 408129,
+   "ageDays": 137,
+   "top10Pct": 25,
+   "dead": false,
+   "risk": {
+    "total": 9,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.2366449426609304,
+      "detail": "$500 moves price ~0.2% (reserve $421,574)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 3.75,
+      "detail": "top-10 wallets hold 25% · 8459 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "137 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 1.4952268260090744,
+      "detail": "hourly σ 1.8% · max drawdown 15%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 3.22243771614587,
+      "detail": "last trade 2h ago · 24h vol/reserve 0.97×"
+     }
+    ],
+    "impact": 0.002366449426609304,
+    "stats": {
+     "ret": 0.6803550964235678,
+     "vol": 0.017979402470275033,
+     "maxDrawdown": 0.15489557932284725,
+     "last": 1.8719086573590291
+    }
+   }
+  },
+  {
+   "symbol": "VANTA",
+   "dex": "Meteora",
+   "reserveUsd": 104736,
+   "volume24hUsd": 106961,
+   "ageDays": 280,
+   "top10Pct": 56,
+   "dead": false,
+   "risk": {
+    "total": 24,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.9457516834379965,
+      "detail": "$500 moves price ~0.9% (reserve $104,736)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 11.5,
+      "detail": "top-10 wallets hold 56% · 4214 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "280 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 7.7561399300777,
+      "detail": "hourly σ 6.0% · max drawdown 91%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 3.4433105853268096,
+      "detail": "last trade 5h ago · 24h vol/reserve 1.02×"
+     }
+    ],
+    "impact": 0.009457516834379965,
+    "stats": {
+     "ret": -0.7506872629813827,
+     "vol": 0.059729078412360324,
+     "maxDrawdown": 0.9129862645829847,
+     "last": 0.23007815536650966
+    }
+   }
+  },
+  {
+   "symbol": "MISO",
+   "dex": "PumpSwap",
+   "reserveUsd": 203262,
+   "volume24hUsd": 203,
+   "ageDays": 5,
+   "top10Pct": 44,
+   "dead": true,
+   "risk": {
+    "total": 38,
+    "verdict": "AVOID",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.4895673204022285,
+      "detail": "$500 moves price ~0.5% (reserve $203,262)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 8.5,
+      "detail": "top-10 wallets hold 44% · 5875 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 6.109243748081782,
+      "detail": "5 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 8.138210789898041,
+      "detail": "hourly σ 5.1% · max drawdown 100%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 15,
+      "detail": "DEAD — last trade 151h ago"
+     }
+    ],
+    "impact": 0.004895673204022285,
+    "stats": {
+     "ret": -0.9927354252114309,
+     "vol": 0.05067218583602715,
+     "maxDrawdown": 0.9971413427657538,
+     "last": 0.010017282232101748
+    }
+   }
+  },
+  {
+   "symbol": "QUARTZ",
+   "dex": "Raydium",
+   "reserveUsd": 265573,
+   "volume24hUsd": 119996,
+   "ageDays": 72,
+   "top10Pct": 43,
+   "dead": false,
+   "risk": {
+    "total": 17,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.37513176503246765,
+      "detail": "$500 moves price ~0.4% (reserve $265,573)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 8.25,
+      "detail": "top-10 wallets hold 43% · 6716 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0.6833856993977205,
+      "detail": "72 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 3.4178576886651117,
+      "detail": "hourly σ 3.5% · max drawdown 38%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 4.771246260344959,
+      "detail": "last trade 2h ago · 24h vol/reserve 0.45×"
+     }
+    ],
+    "impact": 0.0037513176503246766,
+    "stats": {
+     "ret": 1.0691877771869147,
+     "vol": 0.034501556876695115,
+     "maxDrawdown": 0.3756072391915217,
+     "last": 1.7418974112176209
+    }
+   }
+  },
+  {
+   "symbol": "LOOM",
+   "dex": "Orca",
+   "reserveUsd": 259115,
+   "volume24hUsd": 298619,
+   "ageDays": 363,
+   "top10Pct": 39,
+   "dead": false,
+   "risk": {
+    "total": 13,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.38444534148357457,
+      "detail": "$500 moves price ~0.4% (reserve $259,115)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 7.25,
+      "detail": "top-10 wallets hold 39% · 6633 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "363 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 2.9285740837906618,
+      "detail": "hourly σ 3.5% · max drawdown 31%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 2.669388354129562,
+      "detail": "last trade 2h ago · 24h vol/reserve 1.15×"
+     }
+    ],
+    "impact": 0.003844453414835746,
+    "stats": {
+     "ret": 2.4044604442417796,
+     "vol": 0.034632373421658626,
+     "maxDrawdown": 0.30528242528712757,
+     "last": 4.046439554325416
+    }
+   }
+  },
+  {
+   "symbol": "PIVOT",
+   "dex": "Meteora",
+   "reserveUsd": 301020,
+   "volume24hUsd": 293180,
+   "ageDays": 388,
+   "top10Pct": 40,
+   "dead": false,
+   "risk": {
+    "total": 17,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.33110390040394677,
+      "detail": "$500 moves price ~0.3% (reserve $301,020)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 7.5,
+      "detail": "top-10 wallets hold 40% · 7149 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "388 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 5.871703515274109,
+      "detail": "hourly σ 3.1% · max drawdown 74%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 3.2048949066132897,
+      "detail": "last trade 2h ago · 24h vol/reserve 0.97×"
+     }
+    ],
+    "impact": 0.0033110390040394675,
+    "stats": {
+     "ret": -0.2673663447471195,
+     "vol": 0.03074110139996578,
+     "maxDrawdown": 0.738435681284168,
+     "last": 0.25980226233237896
+    }
+   }
+  },
+  {
+   "symbol": "SABLE",
+   "dex": "PumpSwap",
+   "reserveUsd": 3851,
+   "volume24hUsd": 4,
+   "ageDays": 24,
+   "top10Pct": 90,
+   "dead": true,
+   "risk": {
+    "total": 83,
+    "verdict": "AVOID",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 20.614306328592043,
+      "detail": "$500 moves price ~20.6% (reserve $3,851)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 20,
+      "detail": "top-10 wallets hold 90% · 670 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 15,
+      "detail": "mint LIVE · freeze LIVE"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 3.0102999566398116,
+      "detail": "24 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 9.236149327912745,
+      "detail": "hourly σ 9.9% · max drawdown 100%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 15,
+      "detail": "DEAD — last trade 133h ago"
+     }
+    ],
+    "impact": 0.20614306328592044,
+    "stats": {
+     "ret": -0.9501146179459565,
+     "vol": 0.09927074052095788,
+     "maxDrawdown": 0.9953005471844073,
+     "last": 0.07252844437227765
+    }
+   }
+  },
+  {
+   "symbol": "TUNDRA",
+   "dex": "Raydium",
+   "reserveUsd": 108288,
+   "volume24hUsd": 14473,
+   "ageDays": 340,
+   "top10Pct": 57,
+   "dead": false,
+   "risk": {
+    "total": 25,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.9150135422004246,
+      "detail": "$500 moves price ~0.9% (reserve $108,288)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 11.75,
+      "detail": "top-10 wallets hold 57% · 4285 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "340 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 6.434070490870749,
+      "detail": "hourly σ 5.9% · max drawdown 73%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 5.599041445035461,
+      "detail": "last trade 0h ago · 24h vol/reserve 0.13×"
+     }
+    ],
+    "impact": 0.009150135422004246,
+    "stats": {
+     "ret": -0.5574634863630644,
+     "vol": 0.05917011763501484,
+     "maxDrawdown": 0.7259443798876095,
+     "last": 0.060874134892880974
+    }
+   }
+  },
+  {
+   "symbol": "HELIX",
+   "dex": "Orca",
+   "reserveUsd": 5703,
+   "volume24hUsd": 3625,
+   "ageDays": 286,
+   "top10Pct": 86,
+   "dead": false,
+   "risk": {
+    "total": 62,
+    "verdict": "WATCH",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 14.918693122482471,
+      "detail": "$500 moves price ~14.9% (reserve $5,703)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 19,
+      "detail": "top-10 wallets hold 86% · 882 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 15,
+      "detail": "mint LIVE · freeze LIVE"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "286 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 8.852062848182797,
+      "detail": "hourly σ 9.7% · max drawdown 95%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 4.346630016818428,
+      "detail": "last trade 3h ago · 24h vol/reserve 0.64×"
+     }
+    ],
+    "impact": 0.1491869312248247,
+    "stats": {
+     "ret": -0.5170189327499283,
+     "vol": 0.09652669804092856,
+     "maxDrawdown": 0.9493911887904287,
+     "last": 0.9623152701651165
+    }
+   }
+  },
+  {
+   "symbol": "MARLIN",
+   "dex": "Meteora",
+   "reserveUsd": 385030,
+   "volume24hUsd": 554314,
+   "ageDays": 296,
+   "top10Pct": 32,
+   "dead": false,
+   "risk": {
+    "total": 11,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.2590472243089915,
+      "detail": "$500 moves price ~0.3% (reserve $385,030)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 5.5,
+      "detail": "top-10 wallets hold 32% · 8085 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "296 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 2.5841609510328043,
+      "detail": "hourly σ 2.1% · max drawdown 30%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 2.188048928325687,
+      "detail": "last trade 5h ago · 24h vol/reserve 1.44×"
+     }
+    ],
+    "impact": 0.0025904722430899153,
+    "stats": {
+     "ret": 0.43914493519403464,
+     "vol": 0.02052774193371962,
+     "maxDrawdown": 0.30213648873131616,
+     "last": 0.9667757505498421
+    }
+   }
+  },
+  {
+   "symbol": "COBALT",
+   "dex": "PumpSwap",
+   "reserveUsd": 273502,
+   "volume24hUsd": 274,
+   "ageDays": 2,
+   "top10Pct": 36,
+   "dead": true,
+   "risk": {
+    "total": 37,
+    "verdict": "AVOID",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.3642960707025814,
+      "detail": "$500 moves price ~0.4% (reserve $273,502)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 6.5,
+      "detail": "top-10 wallets hold 36% · 6815 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 7.614393726401688,
+      "detail": "2 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 7.975248500312417,
+      "detail": "hourly σ 4.4% · max drawdown 99%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 15,
+      "detail": "DEAD — last trade 175h ago"
+     }
+    ],
+    "impact": 0.003642960707025814,
+    "stats": {
+     "ret": -0.9853139013397442,
+     "vol": 0.04443287075232053,
+     "maxDrawdown": 0.9942342894248088,
+     "last": 0.010902195957489761
+    }
+   }
+  },
+  {
+   "symbol": "FERN",
+   "dex": "Raydium",
+   "reserveUsd": 409144,
+   "volume24hUsd": 696721,
+   "ageDays": 219,
+   "top10Pct": 27,
+   "dead": false,
+   "risk": {
+    "total": 7,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.2438168058047905,
+      "detail": "$500 moves price ~0.2% (reserve $409,144)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 4.25,
+      "detail": "top-10 wallets hold 27% · 8334 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "219 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 1.478869315516138,
+      "detail": "hourly σ 1.9% · max drawdown 15%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 1.0181362159622578,
+      "detail": "last trade 2h ago · 24h vol/reserve 1.70×"
+     }
+    ],
+    "impact": 0.002438168058047905,
+    "stats": {
+     "ret": 1.775046591758314,
+     "vol": 0.01889710989965982,
+     "maxDrawdown": 0.1495621964217836,
+     "last": 2.6910720408631583
+    }
+   }
+  },
+  {
+   "symbol": "ONYX",
+   "dex": "Orca",
+   "reserveUsd": 42199,
+   "volume24hUsd": 5917,
+   "ageDays": 153,
+   "top10Pct": 71,
+   "dead": false,
+   "risk": {
+    "total": 38,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 2.314868399731475,
+      "detail": "$500 moves price ~2.3% (reserve $42,199)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 15.25,
+      "detail": "top-10 wallets hold 71% · 2661 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 9,
+      "detail": "mint LIVE · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "153 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 5.462102160218469,
+      "detail": "hourly σ 7.7% · max drawdown 53%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 5.959631911710077,
+      "detail": "last trade 4h ago · 24h vol/reserve 0.14×"
+     }
+    ],
+    "impact": 0.02314868399731475,
+    "stats": {
+     "ret": 9.434209052616659,
+     "vol": 0.07691200783122687,
+     "maxDrawdown": 0.5291590585414895,
+     "last": 7.115318585870646
+    }
+   }
+  },
+  {
+   "symbol": "PRISM",
+   "dex": "Meteora",
+   "reserveUsd": 82501,
+   "volume24hUsd": 27498,
+   "ageDays": 390,
+   "top10Pct": 64,
+   "dead": false,
+   "risk": {
+    "total": 28,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 1.1975904480185866,
+      "detail": "$500 moves price ~1.2% (reserve $82,501)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 13.5,
+      "detail": "top-10 wallets hold 64% · 3737 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "390 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 7.7763728192761,
+      "detail": "hourly σ 6.6% · max drawdown 90%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 5.253605974216957,
+      "detail": "last trade 3h ago · 24h vol/reserve 0.33×"
+     }
+    ],
+    "impact": 0.011975904480185866,
+    "stats": {
+     "ret": -0.8042977452552489,
+     "vol": 0.06588530710787921,
+     "maxDrawdown": 0.8957747060749393,
+     "last": 0.33208519212553
+    }
+   }
+  },
+  {
+   "symbol": "RIDGE",
+   "dex": "PumpSwap",
+   "reserveUsd": 24882,
+   "volume24hUsd": 25,
+   "ageDays": 34,
+   "top10Pct": 78,
+   "dead": true,
+   "risk": {
+    "total": 56,
+    "verdict": "AVOID",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 3.8636890503052315,
+      "detail": "$500 moves price ~3.9% (reserve $24,882)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 17,
+      "detail": "top-10 wallets hold 78% · 2026 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 9,
+      "detail": "mint LIVE · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 2.2796597782486216,
+      "detail": "34 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 9.064991342899582,
+      "detail": "hourly σ 9.1% · max drawdown 100%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 15,
+      "detail": "DEAD — last trade 132h ago"
+     }
+    ],
+    "impact": 0.038636890503052315,
+    "stats": {
+     "ret": -0.9785751960613972,
+     "vol": 0.09102518519832634,
+     "maxDrawdown": 0.9977736687462216,
+     "last": 0.017795752032189038
+    }
+   }
+  },
+  {
+   "symbol": "SOLSTICE",
+   "dex": "Raydium",
+   "reserveUsd": 60360,
+   "volume24hUsd": 58597,
+   "ageDays": 359,
+   "top10Pct": 64,
+   "dead": false,
+   "risk": {
+    "total": 25,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 1.6297262059973925,
+      "detail": "$500 moves price ~1.6% (reserve $60,360)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 13.5,
+      "detail": "top-10 wallets hold 64% · 3192 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "359 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 6.965066080441939,
+      "detail": "hourly σ 6.9% · max drawdown 77%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 3.214384817853442,
+      "detail": "last trade 2h ago · 24h vol/reserve 0.97×"
+     }
+    ],
+    "impact": 0.016297262059973925,
+    "stats": {
+     "ret": -0.43993452232600894,
+     "vol": 0.06946698628202944,
+     "maxDrawdown": 0.768178464448344,
+     "last": 0.6535234431113741
+    }
+   }
+  },
+  {
+   "symbol": "BRINE",
+   "dex": "Orca",
+   "reserveUsd": 1815,
+   "volume24hUsd": 772,
+   "ageDays": 310,
+   "top10Pct": 91,
+   "dead": false,
+   "risk": {
+    "total": 74,
+    "verdict": "AVOID",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 25,
+      "detail": "$500 moves price ~35.5% (reserve $1,815)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 20,
+      "detail": "top-10 wallets hold 91% · 270 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 15,
+      "detail": "mint LIVE · freeze LIVE"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "310 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 8.784009434746947,
+      "detail": "hourly σ 10.4% · max drawdown 92%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 4.72396694214876,
+      "detail": "last trade 1h ago · 24h vol/reserve 0.43×"
+     }
+    ],
+    "impact": 0.3552397868561279,
+    "stats": {
+     "ret": 0.21726433130019496,
+     "vol": 0.10381256071173195,
+     "maxDrawdown": 0.9158787005990106,
+     "last": 2.3575303235260567
+    }
+   }
+  },
+  {
+   "symbol": "CINDER",
+   "dex": "Meteora",
+   "reserveUsd": 15636,
+   "volume24hUsd": 20258,
+   "ageDays": 285,
+   "top10Pct": 78,
+   "dead": false,
+   "risk": {
+    "total": 48,
+    "verdict": "WATCH",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 6.011060351045924,
+      "detail": "$500 moves price ~6.0% (reserve $15,636)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 17,
+      "detail": "top-10 wallets hold 78% · 1584 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 15,
+      "detail": "mint LIVE · freeze LIVE"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "285 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 8.014812803096767,
+      "detail": "hourly σ 8.8% · max drawdown 86%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 2.1132003069838836,
+      "detail": "last trade 0h ago · 24h vol/reserve 1.30×"
+     }
+    ],
+    "impact": 0.06011060351045924,
+    "stats": {
+     "ret": 0.08695636969972886,
+     "vol": 0.08832365423821276,
+     "maxDrawdown": 0.8565694886441495,
+     "last": 0.5289034352541255
+    }
+   }
+  },
+  {
+   "symbol": "DELTA9",
+   "dex": "PumpSwap",
+   "reserveUsd": 395363,
+   "volume24hUsd": 395,
+   "ageDays": 37,
+   "top10Pct": 29,
+   "dead": true,
+   "risk": {
+    "total": 30,
+    "verdict": "AVOID",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.2522939830407985,
+      "detail": "$500 moves price ~0.3% (reserve $395,363)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 4.75,
+      "detail": "top-10 wallets hold 29% · 8193 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 2.1010820169159494,
+      "detail": "37 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 7.751738076371898,
+      "detail": "hourly σ 3.4% · max drawdown 100%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 15,
+      "detail": "DEAD — last trade 150h ago"
+     }
+    ],
+    "impact": 0.0025229398304079846,
+    "stats": {
+     "ret": -0.99077178724966,
+     "vol": 0.03396622695566052,
+     "maxDrawdown": 0.996481024932604,
+     "last": 0.009529846079106117
+    }
+   }
+  },
+  {
+   "symbol": "EMBER",
+   "dex": "Raydium",
+   "reserveUsd": 105594,
+   "volume24hUsd": 181414,
+   "ageDays": 188,
+   "top10Pct": 56,
+   "dead": false,
+   "risk": {
+    "total": 21,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.9381391072668255,
+      "detail": "$500 moves price ~0.9% (reserve $105,594)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 11.5,
+      "detail": "top-10 wallets hold 56% · 4231 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "188 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 7.583125464775206,
+      "detail": "hourly σ 6.1% · max drawdown 88%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 0.8459003352463208,
+      "detail": "last trade 1h ago · 24h vol/reserve 1.72×"
+     }
+    ],
+    "impact": 0.009381391072668254,
+    "stats": {
+     "ret": -0.3149398412940927,
+     "vol": 0.060856839152305886,
+     "maxDrawdown": 0.8845874283481122,
+     "last": 0.575911175859174
+    }
+   }
+  },
+  {
+   "symbol": "FJORD",
+   "dex": "Orca",
+   "reserveUsd": 102978,
+   "volume24hUsd": 96369,
+   "ageDays": 159,
+   "top10Pct": 58,
+   "dead": false,
+   "risk": {
+    "total": 21,
+    "verdict": "PAPER-OK",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.961741906941853,
+      "detail": "$500 moves price ~1.0% (reserve $102,978)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 12,
+      "detail": "top-10 wallets hold 58% · 4178 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "159 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 4.577595967793493,
+      "detail": "hourly σ 6.3% · max drawdown 45%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 3.572817960023732,
+      "detail": "last trade 4h ago · 24h vol/reserve 0.94×"
+     }
+    ],
+    "impact": 0.00961741906941853,
+    "stats": {
+     "ret": 4.697615962383132,
+     "vol": 0.0625284218584446,
+     "maxDrawdown": 0.44976784239190437,
+     "last": 4.107828600567514
+    }
+   }
+  },
+  {
+   "symbol": "GLINT",
+   "dex": "Meteora",
+   "reserveUsd": 6367,
+   "volume24hUsd": 3246,
+   "ageDays": 301,
+   "top10Pct": 88,
+   "dead": false,
+   "risk": {
+    "total": 60,
+    "verdict": "WATCH",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 13.574046423238768,
+      "detail": "$500 moves price ~13.6% (reserve $6,367)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 19.5,
+      "detail": "top-10 wallets hold 88% · 946 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 15,
+      "detail": "mint LIVE · freeze LIVE"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 0,
+      "detail": "301 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 7.164656264173695,
+      "detail": "hourly σ 9.6% · max drawdown 71%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 4.85083297017854,
+      "detail": "last trade 4h ago · 24h vol/reserve 0.51×"
+     }
+    ],
+    "impact": 0.13574046423238767,
+    "stats": {
+     "ret": 3.426761695356717,
+     "vol": 0.0960545718969043,
+     "maxDrawdown": 0.7098747417492077,
+     "last": 3.3462868048186065
+    }
+   }
+  },
+  {
+   "symbol": "HARBOR",
+   "dex": "PumpSwap",
+   "reserveUsd": 394509,
+   "volume24hUsd": 395,
+   "ageDays": 3,
+   "top10Pct": 31,
+   "dead": true,
+   "risk": {
+    "total": 35,
+    "verdict": "AVOID",
+    "parts": [
+     {
+      "key": "liquidity",
+      "label": "Liquidity vs your size",
+      "weight": 25,
+      "score": 0.25283874703230524,
+      "detail": "$500 moves price ~0.3% (reserve $394,509)"
+     },
+     {
+      "key": "holders",
+      "label": "Holder concentration",
+      "weight": 20,
+      "score": 5.25,
+      "detail": "top-10 wallets hold 31% · 8184 holders"
+     },
+     {
+      "key": "authority",
+      "label": "Mint / freeze authority",
+      "weight": 15,
+      "score": 0,
+      "detail": "mint revoked · freeze revoked"
+     },
+     {
+      "key": "age",
+      "label": "Pool age",
+      "weight": 10,
+      "score": 6.9897000433601875,
+      "detail": "3 days old"
+     },
+     {
+      "key": "volatility",
+      "label": "Volatility + drawdown",
+      "weight": 15,
+      "score": 7.669342069279677,
+      "detail": "hourly σ 3.2% · max drawdown 99%"
+     },
+     {
+      "key": "activity",
+      "label": "Activity / staleness",
+      "weight": 15,
+      "score": 15,
+      "detail": "DEAD — last trade 169h ago"
+     }
+    ],
+    "impact": 0.002528387470323052,
+    "stats": {
+     "ret": -0.9783635839667939,
+     "vol": 0.03204038397276794,
+     "maxDrawdown": 0.9909986336594871,
+     "last": 0.02708743610059143
+    }
+   }
+  }
+ ],
+ "honest": {
+  "trades": 97,
+  "deadPoolTrades": 7,
+  "winRate": 0.3917525773195876,
+  "totalPnlUsd": -730.6517513840352,
+  "maxDrawdownUsd": 2417.607401515631,
+  "avgReturnPct": -0.015064984564619292
+ },
+ "survivors": {
+  "trades": 90,
+  "deadPoolTrades": 0,
+  "winRate": 0.4111111111111111,
+  "totalPnlUsd": -126.29849234553728,
+  "maxDrawdownUsd": 2226.5523704574684,
+  "avgReturnPct": -0.00280663316323416
+ },
+ "biasUsd": 604.3532590384979,
+ "deadPools": 6,
+ "totalPools": 24,
+ "curveH": [
+  {
+   "ts": 1796037696101,
+   "equityUsd": -156.86632332635352
+  },
+  {
+   "ts": 1796174496101,
+   "equityUsd": -25.943285031759785
+  },
+  {
+   "ts": 1796174496102,
+   "equityUsd": 314.89037106359865
+  },
+  {
+   "ts": 1796174496103,
+   "equityUsd": 170.97114749108079
+  },
+  {
+   "ts": 1796023296104,
+   "equityUsd": 471.72997946830844
+  },
+  {
+   "ts": 1796174496105,
+   "equityUsd": 517.6258522638127
+  },
+  {
+   "ts": 1796044896105,
+   "equityUsd": 359.4878565866478
+  },
+  {
+   "ts": 1795940496106,
+   "equityUsd": 743.2406730632601
+  },
+  {
+   "ts": 1796149296108,
+   "equityUsd": 581.6764057077041
+  },
+  {
+   "ts": 1795998096108,
+   "equityUsd": 408.6909692712428
+  },
+  {
+   "ts": 1796066496108,
+   "equityUsd": 249.40206151001797
+  },
+  {
+   "ts": 1795998096108,
+   "equityUsd": 653.6310267097958
+  },
+  {
+   "ts": 1796120496108,
+   "equityUsd": 1052.287784477338
+  },
+  {
+   "ts": 1796048496108,
+   "equityUsd": 897.8278358274416
+  },
+  {
+   "ts": 1796008896108,
+   "equityUsd": 690.2181558650625
+  },
+  {
+   "ts": 1796044896099,
+   "equityUsd": 1026.5644385877765
+  },
+  {
+   "ts": 1796052096106,
+   "equityUsd": 858.2665695454677
+  },
+  {
+   "ts": 1796221296105,
+   "equityUsd": 1203.5318825625482
+  },
+  {
+   "ts": 1796066496106,
+   "equityUsd": 1023.6020695205148
+  },
+  {
+   "ts": 1796224896104,
+   "equityUsd": 863.3546974827868
+  },
+  {
+   "ts": 1796242896106,
+   "equityUsd": 756.8684643032984
+  },
+  {
+   "ts": 1796264496108,
+   "equityUsd": 1001.740973842224
+  },
+  {
+   "ts": 1796052096104,
+   "equityUsd": 779.335654432033
+  },
+  {
+   "ts": 1796052096108,
+   "equityUsd": 585.348101973495
+  },
+  {
+   "ts": 1796224896099,
+   "equityUsd": 385.25094051232304
+  },
+  {
+   "ts": 1796318496100,
+   "equityUsd": 349.0413091687508
+  },
+  {
+   "ts": 1796124096101,
+   "equityUsd": 193.26810583113382
+  },
+  {
+   "ts": 1796217696108,
+   "equityUsd": 497.4443998179706
+  },
+  {
+   "ts": 1796192496106,
+   "equityUsd": 881.7331998963093
+  },
+  {
+   "ts": 1796386896108,
+   "equityUsd": 1071.7936969929408
+  },
+  {
+   "ts": 1796185296108,
+   "equityUsd": 884.4750299756641
+  },
+  {
+   "ts": 1796440896102,
+   "equityUsd": 1072.6271454162434
+  },
+  {
+   "ts": 1796412096106,
+   "equityUsd": 1521.6612989025357
+  },
+  {
+   "ts": 1796260896108,
+   "equityUsd": 1296.607691088266
+  },
+  {
+   "ts": 1796487696105,
+   "equityUsd": 1303.634054977055
+  },
+  {
+   "ts": 1796444496101,
+   "equityUsd": 1147.9666468686248
+  },
+  {
+   "ts": 1796408496099,
+   "equityUsd": 957.7811843468842
+  },
+  {
+   "ts": 1796552496105,
+   "equityUsd": 936.3025875898163
+  },
+  {
+   "ts": 1796318496108,
+   "equityUsd": 736.1763262748887
+  },
+  {
+   "ts": 1796343696108,
+   "equityUsd": 574.4796777907711
+  },
+  {
+   "ts": 1796336496104,
+   "equityUsd": 356.89586764487876
+  },
+  {
+   "ts": 1796592096108,
+   "equityUsd": 271.5443722203753
+  },
+  {
+   "ts": 1796473296108,
+   "equityUsd": 91.51256001148693
+  },
+  {
+   "ts": 1796372496108,
+   "equityUsd": -131.01516207842934
+  },
+  {
+   "ts": 1796379696106,
+   "equityUsd": -322.07019313659185
+  },
+  {
+   "ts": 1796361696104,
+   "equityUsd": -538.9624573952049
+  },
+  {
+   "ts": 1796624496104,
+   "equityUsd": -463.83184958212576
+  },
+  {
+   "ts": 1796397696104,
+   "equityUsd": -680.6886050364917
+  },
+  {
+   "ts": 1796646096101,
+   "equityUsd": -459.1017807100649
+  },
+  {
+   "ts": 1796653296108,
+   "equityUsd": -329.80319572110767
+  },
+  {
+   "ts": 1796678496100,
+   "equityUsd": -195.4915185142105
+  },
+  {
+   "ts": 1796527296106,
+   "equityUsd": -392.20817530430134
+  },
+  {
+   "ts": 1796448096108,
+   "equityUsd": -619.0951676212047
+  },
+  {
+   "ts": 1796512896102,
+   "equityUsd": -773.7379999157588
+  },
+  {
+   "ts": 1796570496108,
+   "equityUsd": -470.5050477301232
+  },
+  {
+   "ts": 1796480496104,
+   "equityUsd": -685.8683732166176
+  },
+  {
+   "ts": 1796494896104,
+   "equityUsd": -895.9461026130951
+  },
+  {
+   "ts": 1796545296099,
+   "equityUsd": -572.5721889853214
+  },
+  {
+   "ts": 1796610096101,
+   "equityUsd": -746.1751133759053
+  },
+  {
+   "ts": 1796599296099,
+   "equityUsd": -358.7399193233281
+  },
+  {
+   "ts": 1796592096108,
+   "equityUsd": -525.4984244326197
+  },
+  {
+   "ts": 1796822496105,
+   "equityUsd": -514.6434230713286
+  },
+  {
+   "ts": 1796620896108,
+   "equityUsd": -716.5204505884963
+  },
+  {
+   "ts": 1796851296102,
+   "equityUsd": -554.2118601113149
+  },
+  {
+   "ts": 1796678496108,
+   "equityUsd": -176.12232350947966
+  },
+  {
+   "ts": 1796660496104,
+   "equityUsd": -393.31646111276905
+  },
+  {
+   "ts": 1796862096103,
+   "equityUsd": -80.79521572091619
+  },
+  {
+   "ts": 1796624496099,
+   "equityUsd": -267.70577072374186
+  },
+  {
+   "ts": 1796883696106,
+   "equityUsd": -19.117202217358198
+  },
+  {
+   "ts": 1796682096099,
+   "equityUsd": -216.48406671805975
+  },
+  {
+   "ts": 1796890896104,
+   "equityUsd": -164.09086106488678
+  },
+  {
+   "ts": 1796912496101,
+   "equityUsd": -180.73323882920408
+  },
+  {
+   "ts": 1796689296106,
+   "equityUsd": -368.30174643651515
+  },
+  {
+   "ts": 1796728896104,
+   "equityUsd": -584.2279911995174
+  },
+  {
+   "ts": 1796768496108,
+   "equityUsd": -219.2261182295362
+  },
+  {
+   "ts": 1796952096100,
+   "equityUsd": -198.5429757349303
+  },
+  {
+   "ts": 1796840496108,
+   "equityUsd": 184.9008427496456
+  },
+  {
+   "ts": 1797031296099,
+   "equityUsd": 59.669512698559544
+  },
+  {
+   "ts": 1796800896108,
+   "equityUsd": -115.46617150812415
+  },
+  {
+   "ts": 1797031296108,
+   "equityUsd": -0.9844115419654287
+  },
+  {
+   "ts": 1797002496106,
+   "equityUsd": -156.94460664105276
+  },
+  {
+   "ts": 1796944896108,
+   "equityUsd": -332.46261729064145
+  },
+  {
+   "ts": 1796890896108,
+   "equityUsd": 18.625237706792234
+  },
+  {
+   "ts": 1796887296108,
+   "equityUsd": -203.8993822234727
+  },
+  {
+   "ts": 1796862096104,
+   "equityUsd": -421.72891788196125
+  },
+  {
+   "ts": 1796872896108,
+   "equityUsd": -584.7147713413533
+  },
+  {
+   "ts": 1797031296101,
+   "equityUsd": -293.1049029766488
+  },
+  {
+   "ts": 1796934096108,
+   "equityUsd": -466.75025456142373
+  },
+  {
+   "ts": 1797031296106,
+   "equityUsd": -162.5149840871734
+  },
+  {
+   "ts": 1797031296108,
+   "equityUsd": -187.45709701423726
+  },
+  {
+   "ts": 1796988096104,
+   "equityUsd": -342.67634685858525
+  },
+  {
+   "ts": 1797031296108,
+   "equityUsd": -450.014949383157
+  },
+  {
+   "ts": 1796984496104,
+   "equityUsd": -655.0626398863452
+  },
+  {
+   "ts": 1797031296102,
+   "equityUsd": -662.8273760631139
+  },
+  {
+   "ts": 1797031296105,
+   "equityUsd": -646.8838369509939
+  },
+  {
+   "ts": 1797031296105,
+   "equityUsd": -641.5254870562267
+  },
+  {
+   "ts": 1797031296104,
+   "equityUsd": -730.6517513840352
+  }
+ ],
+ "curveS": [
+  {
+   "ts": 1796174496101,
+   "equityUsd": 130.92303829459374
+  },
+  {
+   "ts": 1796174496102,
+   "equityUsd": 471.75669438995214
+  },
+  {
+   "ts": 1796174496103,
+   "equityUsd": 327.8374708174343
+  },
+  {
+   "ts": 1796023296104,
+   "equityUsd": 628.5963027946619
+  },
+  {
+   "ts": 1796174496105,
+   "equityUsd": 674.4921755901662
+  },
+  {
+   "ts": 1796149296108,
+   "equityUsd": 512.9279082346102
+  },
+  {
+   "ts": 1795998096108,
+   "equityUsd": 339.94247179814886
+  },
+  {
+   "ts": 1795998096108,
+   "equityUsd": 744.1714369979267
+  },
+  {
+   "ts": 1796120496108,
+   "equityUsd": 1142.8281947654689
+  },
+  {
+   "ts": 1796008896108,
+   "equityUsd": 935.2185148030896
+  },
+  {
+   "ts": 1796044896099,
+   "equityUsd": 1271.5647975258037
+  },
+  {
+   "ts": 1796221296105,
+   "equityUsd": 1616.830110542884
+  },
+  {
+   "ts": 1796066496106,
+   "equityUsd": 1436.9002975008507
+  },
+  {
+   "ts": 1796224896104,
+   "equityUsd": 1276.6529254631228
+  },
+  {
+   "ts": 1796242896106,
+   "equityUsd": 1170.1666922836343
+  },
+  {
+   "ts": 1796264496108,
+   "equityUsd": 1415.03920182256
+  },
+  {
+   "ts": 1796052096104,
+   "equityUsd": 1192.633882412369
+  },
+  {
+   "ts": 1796052096108,
+   "equityUsd": 998.646329953831
+  },
+  {
+   "ts": 1796224896099,
+   "equityUsd": 798.5491684926591
+  },
+  {
+   "ts": 1796318496100,
+   "equityUsd": 762.3395371490868
+  },
+  {
+   "ts": 1796124096101,
+   "equityUsd": 606.5663338114698
+  },
+  {
+   "ts": 1796217696108,
+   "equityUsd": 910.7426277983066
+  },
+  {
+   "ts": 1796192496106,
+   "equityUsd": 1295.0314278766452
+  },
+  {
+   "ts": 1796386896108,
+   "equityUsd": 1485.0919249732767
+  },
+  {
+   "ts": 1796185296108,
+   "equityUsd": 1297.773257956
+  },
+  {
+   "ts": 1796440896102,
+   "equityUsd": 1485.925373396579
+  },
+  {
+   "ts": 1796412096106,
+   "equityUsd": 1934.9595268828714
+  },
+  {
+   "ts": 1796260896108,
+   "equityUsd": 1709.9059190686016
+  },
+  {
+   "ts": 1796487696105,
+   "equityUsd": 1716.9322829573907
+  },
+  {
+   "ts": 1796444496101,
+   "equityUsd": 1561.2648748489605
+  },
+  {
+   "ts": 1796408496099,
+   "equityUsd": 1371.0794123272199
+  },
+  {
+   "ts": 1796552496105,
+   "equityUsd": 1349.600815570152
+  },
+  {
+   "ts": 1796318496108,
+   "equityUsd": 1149.4745542552243
+  },
+  {
+   "ts": 1796343696108,
+   "equityUsd": 987.7779057711068
+  },
+  {
+   "ts": 1796336496104,
+   "equityUsd": 770.1940956252145
+  },
+  {
+   "ts": 1796592096108,
+   "equityUsd": 684.842600200711
+  },
+  {
+   "ts": 1796473296108,
+   "equityUsd": 504.8107879918226
+  },
+  {
+   "ts": 1796372496108,
+   "equityUsd": 282.28306590190635
+  },
+  {
+   "ts": 1796361696104,
+   "equityUsd": 65.39080164329329
+  },
+  {
+   "ts": 1796624496104,
+   "equityUsd": 140.5214094563724
+  },
+  {
+   "ts": 1796397696104,
+   "equityUsd": -76.3353459979935
+  },
+  {
+   "ts": 1796646096101,
+   "equityUsd": 145.25147832843334
+  },
+  {
+   "ts": 1796653296108,
+   "equityUsd": 274.55006331739054
+  },
+  {
+   "ts": 1796678496100,
+   "equityUsd": 408.8617405242877
+  },
+  {
+   "ts": 1796527296106,
+   "equityUsd": 212.14508373419685
+  },
+  {
+   "ts": 1796448096108,
+   "equityUsd": -14.741908582706543
+  },
+  {
+   "ts": 1796512896102,
+   "equityUsd": -169.38474087726067
+  },
+  {
+   "ts": 1796570496108,
+   "equityUsd": 133.84821130837494
+  },
+  {
+   "ts": 1796480496104,
+   "equityUsd": -81.51511417811946
+  },
+  {
+   "ts": 1796494896104,
+   "equityUsd": -291.59284357459705
+  },
+  {
+   "ts": 1796545296099,
+   "equityUsd": 31.781070053176734
+  },
+  {
+   "ts": 1796610096101,
+   "equityUsd": -141.82185433740716
+  },
+  {
+   "ts": 1796599296099,
+   "equityUsd": 245.61333971517007
+  },
+  {
+   "ts": 1796592096108,
+   "equityUsd": 78.85483460587844
+  },
+  {
+   "ts": 1796822496105,
+   "equityUsd": 89.70983596716958
+  },
+  {
+   "ts": 1796620896108,
+   "equityUsd": -112.16719154999815
+  },
+  {
+   "ts": 1796851296102,
+   "equityUsd": 50.14139892718323
+  },
+  {
+   "ts": 1796678496108,
+   "equityUsd": 428.23093552901844
+  },
+  {
+   "ts": 1796660496104,
+   "equityUsd": 211.03679792572908
+  },
+  {
+   "ts": 1796862096103,
+   "equityUsd": 523.5580433175819
+  },
+  {
+   "ts": 1796624496099,
+   "equityUsd": 336.64748831475623
+  },
+  {
+   "ts": 1796883696106,
+   "equityUsd": 585.2360568211399
+  },
+  {
+   "ts": 1796682096099,
+   "equityUsd": 387.8691923204383
+  },
+  {
+   "ts": 1796890896104,
+   "equityUsd": 440.26239797361126
+  },
+  {
+   "ts": 1796912496101,
+   "equityUsd": 423.62002020929395
+  },
+  {
+   "ts": 1796689296106,
+   "equityUsd": 236.05151260198286
+  },
+  {
+   "ts": 1796728896104,
+   "equityUsd": 20.125267838980534
+  },
+  {
+   "ts": 1796768496108,
+   "equityUsd": 385.1271408089617
+  },
+  {
+   "ts": 1796952096100,
+   "equityUsd": 405.8102833035676
+  },
+  {
+   "ts": 1796840496108,
+   "equityUsd": 789.2541017881435
+  },
+  {
+   "ts": 1797031296099,
+   "equityUsd": 664.0227717370575
+  },
+  {
+   "ts": 1796800896108,
+   "equityUsd": 488.88708753037383
+  },
+  {
+   "ts": 1797031296108,
+   "equityUsd": 603.3688474965326
+  },
+  {
+   "ts": 1797002496106,
+   "equityUsd": 447.4086523974453
+  },
+  {
+   "ts": 1796944896108,
+   "equityUsd": 271.89064174785653
+  },
+  {
+   "ts": 1796890896108,
+   "equityUsd": 622.9784967452902
+  },
+  {
+   "ts": 1796887296108,
+   "equityUsd": 400.4538768150252
+  },
+  {
+   "ts": 1796862096104,
+   "equityUsd": 182.62434115653667
+  },
+  {
+   "ts": 1796872896108,
+   "equityUsd": 19.63848769714457
+  },
+  {
+   "ts": 1797031296101,
+   "equityUsd": 311.24835606184905
+  },
+  {
+   "ts": 1796934096108,
+   "equityUsd": 137.60300447707417
+  },
+  {
+   "ts": 1797031296106,
+   "equityUsd": 441.8382749513245
+  },
+  {
+   "ts": 1797031296108,
+   "equityUsd": 416.8961620242606
+  },
+  {
+   "ts": 1796988096104,
+   "equityUsd": 261.6769121799126
+  },
+  {
+   "ts": 1797031296108,
+   "equityUsd": 154.33830965534088
+  },
+  {
+   "ts": 1796984496104,
+   "equityUsd": -50.70938084784734
+  },
+  {
+   "ts": 1797031296102,
+   "equityUsd": -58.47411702461605
+  },
+  {
+   "ts": 1797031296105,
+   "equityUsd": -42.530577912496064
+  },
+  {
+   "ts": 1797031296105,
+   "equityUsd": -37.17222801772882
+  },
+  {
+   "ts": 1797031296104,
+   "equityUsd": -126.29849234553728
+  }
+ ],
+ "trades": [
+  {
+   "symbol": "MISO",
+   "dex": "PumpSwap",
+   "dead": true,
+   "risk": 38,
+   "entryTs": 1795915296101,
+   "exitTs": 1796037696101,
+   "reason": "stop",
+   "entryPx": 2.821775621761648,
+   "exitPx": 1.9653488781432449,
+   "entryImpact": 0.004895673204022285,
+   "exitImpact": 0.004895673204022285,
+   "feeBps": 25,
+   "returnPct": -0.31373264665270706,
+   "pnlUsd": -156.86632332635352
+  },
+  {
+   "symbol": "QUARTZ",
+   "dex": "Raydium",
+   "dead": false,
+   "risk": 17,
+   "entryTs": 1795915296101,
+   "exitTs": 1796174496101,
+   "reason": "time",
+   "entryPx": 1.1173749413279555,
+   "exitPx": 1.4276940662882864,
+   "entryImpact": 0.0037513176503246766,
+   "exitImpact": 0.0037513176503246766,
+   "feeBps": 25,
+   "returnPct": 0.26184607658918746,
+   "pnlUsd": 130.92303829459374
+  },
+  {
+   "symbol": "LOOM",
+   "dex": "Orca",
+   "dead": false,
+   "risk": 13,
+   "entryTs": 1795915296102,
+   "exitTs": 1796174496102,
+   "reason": "time",
+   "entryPx": 1.3532651274101397,
+   "exitPx": 2.304802499662769,
+   "entryImpact": 0.003844453414835746,
+   "exitImpact": 0.003844453414835746,
+   "feeBps": 25,
+   "returnPct": 0.6816673121907169,
+   "pnlUsd": 340.83365609535844
+  },
+  {
+   "symbol": "PIVOT",
+   "dex": "Meteora",
+   "dead": false,
+   "risk": 17,
+   "entryTs": 1795915296103,
+   "exitTs": 1796174496103,
+   "reason": "time",
+   "entryPx": 0.41635914729933365,
+   "exitPx": 0.2999812108064148,
+   "entryImpact": 0.0033110390040394675,
+   "exitImpact": 0.0033110390040394675,
+   "feeBps": 25,
+   "returnPct": -0.2878384471450357,
+   "pnlUsd": -143.91922357251786
+  },
+  {
+   "symbol": "HELIX",
+   "dex": "Orca",
+   "dead": false,
+   "risk": 62,
+   "entryTs": 1795915296104,
+   "exitTs": 1796023296104,
+   "reason": "take-profit",
+   "entryPx": 4.057121467409334,
+   "exitPx": 8.820186061736479,
+   "entryImpact": 0.1491869312248247,
+   "exitImpact": 0.1491869312248247,
+   "feeBps": 25,
+   "returnPct": 0.6015176639544553,
+   "pnlUsd": 300.75883197722766
+  },
+  {
+   "symbol": "MARLIN",
+   "dex": "Meteora",
+   "dead": false,
+   "risk": 11,
+   "entryTs": 1795915296105,
+   "exitTs": 1796174496105,
+   "reason": "time",
+   "entryPx": 0.8713848640252849,
+   "exitPx": 0.9611061495642241,
+   "entryImpact": 0.0025904722430899153,
+   "exitImpact": 0.0025904722430899153,
+   "feeBps": 25,
+   "returnPct": 0.09179174559100844,
+   "pnlUsd": 45.895872795504225
+  },
+  {
+   "symbol": "COBALT",
+   "dex": "PumpSwap",
+   "dead": true,
+   "risk": 37,
+   "entryTs": 1795915296105,
+   "exitTs": 1796044896105,
+   "reason": "stop",
+   "entryPx": 1.2697082274666203,
+   "exitPx": 0.8788616021185979,
+   "entryImpact": 0.003642960707025814,
+   "exitImpact": 0.003642960707025814,
+   "feeBps": 25,
+   "returnPct": -0.3162759913543298,
+   "pnlUsd": -158.13799567716492
+  },
+  {
+   "symbol": "RIDGE",
+   "dex": "PumpSwap",
+   "dead": true,
+   "risk": 56,
+   "entryTs": 1795915296106,
+   "exitTs": 1795940496106,
+   "reason": "take-profit",
+   "entryPx": 2.0487081862414005,
+   "exitPx": 3.9317751844981146,
+   "entryImpact": 0.038636890503052315,
+   "exitImpact": 0.038636890503052315,
+   "feeBps": 25,
+   "returnPct": 0.7675056329532246,
+   "pnlUsd": 383.7528164766123
+  }
+ ]
+}
