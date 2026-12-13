@@ -48,18 +48,22 @@ so treat totals as per-trade accounting, not a portfolio equity account.
 Requires Node ≥ 18. No dependencies to install.
 
 ```sh
-cp .env.example .env   # paste your CoinGecko Analyst API key into .env
-npm start              # http://localhost:8787
+npm start              # http://localhost:8787 — live data, no key needed
 npm test               # engine unit tests (6)
+cp .env.example .env   # optional: paste a CoinGecko Analyst API key for higher limits
 ```
 
-**No key yet? It still runs.** Without `COINGECKO_API_KEY` the app serves a
-deterministic, clearly-labelled **demo seed** universe (24 fictional pools,
-6 of them dead) so a judge can exercise the full product offline. The UI
-badge says `DEMO SEED DATA` in that mode and no seed number is presented as a
-market result. With a key, the badge switches to `LIVE — CoinGecko API` and
-seed data is not used at all. If the live API errors, it falls back to seed
-and says so.
+**Live out of the box.** Without a key the app uses CoinGecko's
+[Keyless Public API](https://docs.coingecko.com/docs/keyless-public-api)
+(GeckoTerminal onchain endpoints, ~5 calls/min shared pool — first load
+takes ~30s while pools are enriched sequentially, then it is cached for
+15 minutes). With `COINGECKO_API_KEY` set it uses the Analyst plan on
+pro-api instead: parallel calls, more pools enriched, 5-minute cache.
+Either way the badge says `LIVE — CoinGecko API`. Only if the live API is
+unreachable does it fall back to a deterministic, clearly-labelled
+**demo seed** universe (24 fictional pools, 6 of them dead) so the product
+still runs offline; the badge then says `DEMO SEED DATA` and no seed number
+is presented as a market result.
 
 ## How CoinGecko API is used
 
@@ -68,16 +72,21 @@ signals all come from it (server-side; the key never reaches the browser):
 
 | Endpoint | Used for |
 |---|---|
-| `GET /onchain/networks/solana/trending_pools?include_inactive_source=true` | pool universe |
-| `GET /onchain/networks/solana/new_pools?include_inactive_source=true` | fresh long-tail pools |
-| `GET /onchain/networks/solana/pools/{address}/ohlcv/hour` | 14 days of hourly OHLCV for volatility, drawdown and the backtest |
-| `GET /onchain/networks/solana/tokens/{address}/info` | holder count + top-10 concentration, mint/freeze authority, GT score |
+| `GET /networks/solana/trending_pools?include_inactive_source=true` | pool universe |
+| `GET /networks/solana/new_pools?include_inactive_source=true` | fresh long-tail pools |
+| `GET /networks/solana/pools/{address}/ohlcv/hour` | 14 days of hourly OHLCV for volatility, drawdown and the backtest |
+| `GET /networks/solana/tokens/{address}/info` | holder count + top-10 concentration, mint/freeze authority, GT score |
 
 `include_inactive_source=true` is load-bearing: it is what keeps dead pools
 in the universe instead of letting them vanish — the entire point of the
-tool. A pool with no trade in 72h (via `last_trade_timestamp`) is classified
-dead. Base URL `https://pro-api.coingecko.com/api/v3`, key sent as
-`x-cg-pro-api-key` from the `COINGECKO_API_KEY` environment variable.
+tool. A pool with no trade in 72h (via `last_trade_timestamp`, keyed mode)
+is classified dead; keyless responses omit that field, so dust-reserve
+pools (< $100) are classified dead there instead. Two transports serve the
+same paths: keyed mode prefixes `/onchain` on
+`https://pro-api.coingecko.com/api/v3` with the key sent as
+`x-cg-pro-api-key` from the `COINGECKO_API_KEY` environment variable;
+keyless mode uses `https://api.geckoterminal.com/api/v2` (CoinGecko's
+Keyless Public API) with sequential throttled calls and 429 backoff.
 Data attributed in the UI footer: "Data: CoinGecko API".
 
 ## How Solana is used

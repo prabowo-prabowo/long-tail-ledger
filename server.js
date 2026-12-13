@@ -21,21 +21,18 @@ const KEY = process.env.COINGECKO_API_KEY || '';
 let cache = { at: 0, pools: null, source: 'seed', error: null };
 
 async function getPools() {
-  if (cache.pools && Date.now() - cache.at < 5 * 60_000) return cache;
-  if (KEY) {
-    try {
-      const pools = await fetchPools(KEY);
-      if (pools.length) {
-        cache = { at: Date.now(), pools, source: 'coingecko-live', error: null };
-        return cache;
-      }
-      throw new Error('CoinGecko returned no pools');
-    } catch (e) {
-      cache = { at: Date.now(), pools: seedPools(), source: 'seed', error: String(e.message || e) };
-      return cache;
-    }
+  // Keyless live fetches are slow (rate-limited), so cache them longer.
+  const ttl = cache.source === 'coingecko-live-keyless' ? 15 * 60_000 : 5 * 60_000;
+  if (cache.pools && Date.now() - cache.at < ttl) return cache;
+  try {
+    // With an Analyst key this uses pro-api; without one it uses
+    // CoinGecko's Keyless Public API (GeckoTerminal onchain endpoints).
+    const { pools, mode } = await fetchPools(KEY);
+    if (!pools.length) throw new Error('CoinGecko returned no pools');
+    cache = { at: Date.now(), pools, source: mode, error: null };
+  } catch (e) {
+    cache = { at: Date.now(), pools: seedPools(), source: 'seed', error: String(e.message || e) };
   }
-  cache = { at: Date.now(), pools: seedPools(), source: 'seed', error: null };
   return cache;
 }
 
@@ -101,6 +98,6 @@ function clampNum(v, dflt, lo, hi) {
 
 if (require.main === module) {
   server.listen(PORT, () => console.log(
-    `Long Tail Ledger on http://localhost:${PORT} (${KEY ? 'CoinGecko live' : 'seed demo — set COINGECKO_API_KEY for live data'})`));
+    `Long Tail Ledger on http://localhost:${PORT} (${KEY ? 'CoinGecko Analyst key' : 'CoinGecko keyless live — set COINGECKO_API_KEY for higher limits'})`));
 }
 module.exports = server;

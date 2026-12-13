@@ -20,9 +20,9 @@ async function loadPools() {
   const data = await r.json();
   pools = data.pools; source = data.source;
   const badge = $('sourceBadge');
-  if (source === 'coingecko-live') {
+  if (source === 'coingecko-live' || source === 'coingecko-live-keyless') {
     badge.className = 'badge live';
-    badge.textContent = `● LIVE — CoinGecko API · ${new Date(data.fetchedAt).toLocaleTimeString()}`;
+    badge.textContent = `● LIVE — CoinGecko API${source.endsWith('keyless') ? ' (keyless)' : ''} · ${new Date(data.fetchedAt).toLocaleTimeString()}`;
     $('seedNote').textContent = '';
   } else {
     badge.className = 'badge seed';
