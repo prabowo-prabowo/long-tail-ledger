@@ -78,10 +78,11 @@ const server = http.createServer(async (req, res) => {
       const result = survivorshipCheck(pools, rule, assumptions);
       return json(res, 200, { source, rule, assumptions, ...result });
     }
-    // Static UI
+    // Static UI (plus /lib/*.js so the browser fallback shares the engine)
     const file = url.pathname === '/' ? 'index.html' : url.pathname.slice(1);
-    const full = path.join(__dirname, 'public', path.normalize(file));
-    if (!full.startsWith(path.join(__dirname, 'public'))) return json(res, 403, { error: 'forbidden' });
+    const base = file.startsWith('lib/') ? __dirname : path.join(__dirname, 'public');
+    const full = path.join(base, path.normalize(file));
+    if (!full.startsWith(base)) return json(res, 403, { error: 'forbidden' });
     const data = await fs.promises.readFile(full).catch(() => null);
     if (!data) return json(res, 404, { error: 'not found' });
     res.writeHead(200, { 'content-type': MIME[path.extname(full)] || 'application/octet-stream' });

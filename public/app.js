@@ -14,10 +14,28 @@ function assumptions() {
   };
 }
 
+let rawPools = null; // unenriched-risk pools for client-side backtest
 async function loadPools() {
   const a = assumptions();
-  const r = await fetch(`/api/pools?positionUsd=${a.positionUsd}`);
-  const data = await r.json();
+  let data;
+  try {
+    const r = await fetch(`/api/pools?positionUsd=${a.positionUsd}`);
+    if (!r.ok) throw new Error('no api');
+    data = await r.json();
+    if (!data.pools) throw new Error('no api');
+  } catch {
+    // Static hosting (GitHub Pages): no server, so call CoinGecko's
+    // Keyless Public API directly from the browser (CORS-open) and run
+    // the same engine client-side. Seed only if that also fails.
+    try {
+      const { pools: ps, mode } = await window.LTL.fetchPools('');
+      data = { source: mode, fetchedAt: new Date().toISOString(), pools: ps };
+    } catch (e) {
+      data = { source: 'seed', error: String(e.message || e), pools: window.LTL.seedPools() };
+    }
+    data.pools = data.pools.map((x) => ({ ...x, risk: window.LTL.riskScore(x, a.positionUsd) }));
+  }
+  rawPools = data.pools;
   pools = data.pools; source = data.source;
   const badge = $('sourceBadge');
   if (source === 'coingecko-live' || source === 'coingecko-live-keyless') {
@@ -94,18 +112,32 @@ function drawEquity(honest, survivors) {
 
 async function runBacktest() {
   $('runBtn').textContent = 'Running…';
-  const r = await fetch('/api/backtest', {
-    method: 'POST', headers: { 'content-type': 'application/json' },
-    body: JSON.stringify(assumptions()),
-  });
-  const d = await r.json();
+  let d;
+  try {
+    const r = await fetch('/api/backtest', {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(assumptions()),
+    });
+    if (!r.ok) throw new Error('no api');
+    d = await r.json();
+    if (!d.honest) throw new Error('no api');
+  } catch {
+    const a = assumptions();
+    const rule = { lookbackH: a.lookbackH, entryRet: a.entryRetPct / 100, maxRisk: a.maxRisk,
+      holdH: a.holdH, stopLoss: a.stopLossPct / 100, takeProfit: a.takeProfitPct / 100 };
+    d = window.LTL.survivorshipCheck(rawPools || pools, rule,
+      { positionUsd: a.positionUsd, feeBps: a.feeBps, deadHaircut: a.deadHaircutPct / 100 });
+  }
   $('runBtn').textContent = 'Run backtest (honest vs survivors-only)';
   $('backtestCard').hidden = false;
   const h = d.honest.summary, s = d.survivorsOnly.summary;
   $('biasBox').innerHTML =
     `Same rule, same costs. Survivors-only universe says <b class="${s.totalPnlUsd >= 0 ? 'pos' : 'neg'}">${fmt$(s.totalPnlUsd)}</b>. ` +
     `With the <b>${d.deadPools} dead pools</b> (of ${d.totalPools}) left in, it is <b class="${h.totalPnlUsd >= 0 ? 'pos' : 'neg'}">${fmt$(h.totalPnlUsd)}</b>. ` +
-    `<b>Survivorship bias = ${fmt$(d.biasUsd)}</b> of imaginary profit.`;
+    `<b>Survivorship bias = ${fmt$(d.biasUsd)}</b> of imaginary profit.` +
+    (d.honest.summary.deadPoolTrades === 0
+      ? ` No dead-pool trades under this rule — the risk filter (max ${assumptions().maxRisk}) kept you out of every dead pool, so there was no bias to hide. Raise max risk to see what survivors-only reporting would have concealed.`
+      : '');
   drawEquity(d.honest, d.survivorsOnly);
   $('btSummary').innerHTML = [
     [h.trades, 'trades (honest)'], [h.deadPoolTrades, 'in dead pools'],

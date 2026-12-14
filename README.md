@@ -43,6 +43,12 @@ everywhere. Slippage model: `impact = size / (reserve/2 + size)`, charged on
 entry and exit. Trade PnLs are summed per trade; trades may overlap in time,
 so treat totals as per-trade accounting, not a portfolio equity account.
 
+## Live demo
+
+**https://prabowo-prabowo.github.io/long-tail-ledger/** — static build
+(`docs/`) calling CoinGecko's Keyless Public API directly from the browser;
+first load takes ~30s while pools enrich. Demo video: `demo/demo.mp4`.
+
 ## Run it
 
 Requires Node ≥ 18. No dependencies to install.
@@ -73,7 +79,7 @@ signals all come from it (server-side; the key never reaches the browser):
 | Endpoint | Used for |
 |---|---|
 | `GET /networks/solana/trending_pools?include_inactive_source=true` | pool universe |
-| `GET /networks/solana/new_pools?include_inactive_source=true` | fresh long-tail pools |
+| `GET /networks/solana/new_pools?include_inactive_source=true&page=1..3` | fresh long-tail pools; pages 2–3 are where already-dead pools sit |
 | `GET /networks/solana/pools/{address}/ohlcv/hour` | 14 days of hourly OHLCV for volatility, drawdown and the backtest |
 | `GET /networks/solana/tokens/{address}/info` | holder count + top-10 concentration, mint/freeze authority, GT score |
 
@@ -104,7 +110,7 @@ Data attributed in the UI footer: "Data: CoinGecko API".
 
 ## Honest limitations
 
-- Live universe is trending + new pools (24 max) — a screener, not a full
+- Live universe is trending + three pages of new pools (36 max, dead pools never capped out) — a screener, not a full
   historical census. The bias check is exact for the universe shown.
 - Constant-product impact is an approximation for concentrated-liquidity
   pools (Orca/Meteora); it is shown next to every result so users can judge.
